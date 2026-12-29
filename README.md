@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋 I'm Srivatsav Parasaram</h1>
-<h3 align="center">Aspiring Forward Deployed Engineer | AI Engineer | Software Developer</h3>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Trebuchet+MS&size=13&pause=1000&width=435&lines=Aspiring+Forward+Deployed+Engineer+;AI+Engineer;Software+Developer" alt="Typing SVG" /></a>
 
 <p align="center">
   <a href="https://linkedin.com/in/srivatsavparasaram">

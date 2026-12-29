@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Srivatsav Parasaram</h1>
+<h1 align="center">Hi 👋 I'm Srivatsav Parasaram</h1>
 
 <h3 align="center">Aspiring Forward Deployed Engineer | AI Engineer | Software Developer</h3>
 
@@ -35,7 +35,7 @@
 **Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,sql" />
+  <img src="https://skillicons.dev/icons?i=python,c,js,sql" />
 </p>
 
 **AI / ML / GenAI**

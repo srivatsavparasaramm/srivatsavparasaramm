@@ -1,6 +1,5 @@
 
 <h1 align="center">Hi 👋 I'm Srivatsav Parasaram</h1>
-https://capsule-render.vercel.app/api?type=wave&height=300&color=timeGradient&section=header&reversal=true&text=Srivatsav+Parasaram&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60
 <h3 align="center">Aspiring Forward Deployed Engineer | AI Engineer | Software Developer</h3>
 
 <p align="center">

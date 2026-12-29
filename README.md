@@ -1,8 +1,9 @@
 
 <h1 align="center">Hi 👋 I'm Srivatsav Parasaram</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Trebuchet+MS&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&height=65&lines=Aspiring+Forward+Deployed+Engineer;AI+Engineer;Software+Developer" alt="Animated Banner" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Trebuchet+MS&size=28&pause=1000&width=850&center=true&vCenter=true&lines=Aspiring+Forward+Deployed+Engineer;AI+Engineer;Software+Developer" alt="Typing SVG" />
+  </a>
 </p>
 <p align="center">
   <a href="https://linkedin.com/in/srivatsavparasaram">

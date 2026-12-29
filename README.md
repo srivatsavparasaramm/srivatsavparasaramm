@@ -10,9 +10,6 @@
   <a href="https://github.com/srivatsavparasaramm">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://srivatsavparasaramm.github.io/My_Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=googlechrome" />
-  </a>
 </p>
 
 ---
